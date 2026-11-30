@@ -1,0 +1,311 @@
+check_id,description,published_value,recomputed_value,passed
+py_rows_train,filas de train: inspect/i02 vs. metadata Parquet (pyarrow),560000,560000,True
+py_labels_train,recuento por etiqueta de train: inspect/i03 vs. pyarrow,"[(0, 40000), (1, 40000), (2, 40000), (3, 40000), (4, 40000), (5, 40000), (6, 40000), (7, 40000), (8, 40000), (9, 40000), (10, 40000), (11, 40000), (12, 40000), (13, 40000)]","[(0, 40000), (1, 40000), (2, 40000), (3, 40000), (4, 40000), (5, 40000), (6, 40000), (7, 40000), (8, 40000), (9, 40000), (10, 40000), (11, 40000), (12, 40000), (13, 40000)]",True
+py_distinct_content_train,contenidos distintos en train: inspect/i02 vs. Python,559879,559879,True
+py_rows_test,filas de test: inspect/i02 vs. metadata Parquet (pyarrow),70000,70000,True
+py_labels_test,recuento por etiqueta de test: inspect/i03 vs. pyarrow,"[(0, 5000), (1, 5000), (2, 5000), (3, 5000), (4, 5000), (5, 5000), (6, 5000), (7, 5000), (8, 5000), (9, 5000), (10, 5000), (11, 5000), (12, 5000), (13, 5000)]","[(0, 5000), (1, 5000), (2, 5000), (3, 5000), (4, 5000), (5, 5000), (6, 5000), (7, 5000), (8, 5000), (9, 5000), (10, 5000), (11, 5000), (12, 5000), (13, 5000)]",True
+py_distinct_content_test,contenidos distintos en test: inspect/i02 vs. Python,70000,70000,True
+py_q1a_fragment_0,q1a fragmentos <40 (Company),58,58,True
+py_q1a_glued_0,q1a frases pegadas (Company),8471,8471,True
+py_q1a_fragment_1,q1a fragmentos <40 (EducationalInstitution),9,9,True
+py_q1a_glued_1,q1a frases pegadas (EducationalInstitution),7733,7733,True
+py_q1a_fragment_2,q1a fragmentos <40 (Artist),91,91,True
+py_q1a_glued_2,q1a frases pegadas (Artist),8416,8416,True
+py_q1a_fragment_3,q1a fragmentos <40 (Athlete),14,14,True
+py_q1a_glued_3,q1a frases pegadas (Athlete),9365,9365,True
+py_q1a_fragment_4,q1a fragmentos <40 (OfficeHolder),39,39,True
+py_q1a_glued_4,q1a frases pegadas (OfficeHolder),7798,7798,True
+py_q1a_fragment_5,q1a fragmentos <40 (MeanOfTransportation),13,13,True
+py_q1a_glued_5,q1a frases pegadas (MeanOfTransportation),8444,8444,True
+py_q1a_fragment_6,q1a fragmentos <40 (Building),28,28,True
+py_q1a_glued_6,q1a frases pegadas (Building),9951,9951,True
+py_q1a_fragment_7,q1a fragmentos <40 (NaturalPlace),640,640,True
+py_q1a_glued_7,q1a frases pegadas (NaturalPlace),6878,6878,True
+py_q1a_fragment_8,q1a fragmentos <40 (Village),73,73,True
+py_q1a_glued_8,q1a frases pegadas (Village),6274,6274,True
+py_q1a_fragment_9,q1a fragmentos <40 (Animal),122,122,True
+py_q1a_glued_9,q1a frases pegadas (Animal),9116,9116,True
+py_q1a_fragment_10,q1a fragmentos <40 (Plant),63,63,True
+py_q1a_glued_10,q1a frases pegadas (Plant),7918,7918,True
+py_q1a_fragment_11,q1a fragmentos <40 (Album),58,58,True
+py_q1a_glued_11,q1a frases pegadas (Album),5189,5189,True
+py_q1a_fragment_12,q1a fragmentos <40 (Film),221,221,True
+py_q1a_glued_12,q1a frases pegadas (Film),5606,5606,True
+py_q1a_fragment_13,q1a fragmentos <40 (WrittenWork),22,22,True
+py_q1a_glued_13,q1a frases pegadas (WrittenWork),6559,6559,True
+py_e03_groups,grupos de contenido repetido en train,95,95,True
+py_e03_rows,filas en grupos de contenido repetido en train,216,216,True
+py_q1b_content_overlap,artículos de test con contenido presente en train,17,17,True
+py_q1b_title_overlap,artículos de test con título presente en train,0,0,True
+py_q2a_n_train_0,"q2a n (train, Company)",40000,40000,True
+py_q2a_median_chars_train_0,"q2a mediana de caracteres (train, Company)",339.0,339.0,True
+py_q2a_median_words_train_0,"q2a mediana de palabras (train, Company)",52.0,52.0,True
+py_q2a_over500_train_0,"q2a textos > 500 caracteres (train, Company)",342,342,True
+py_q2a_n_train_1,"q2a n (train, EducationalInstitution)",40000,40000,True
+py_q2a_median_chars_train_1,"q2a mediana de caracteres (train, EducationalInstitution)",333.0,333.0,True
+py_q2a_median_words_train_1,"q2a mediana de palabras (train, EducationalInstitution)",52.0,52.0,True
+py_q2a_over500_train_1,"q2a textos > 500 caracteres (train, EducationalInstitution)",306,306,True
+py_q2a_n_train_2,"q2a n (train, Artist)",40000,40000,True
+py_q2a_median_chars_train_2,"q2a mediana de caracteres (train, Artist)",298.0,298.0,True
+py_q2a_median_words_train_2,"q2a mediana de palabras (train, Artist)",49.0,49.0,True
+py_q2a_over500_train_2,"q2a textos > 500 caracteres (train, Artist)",263,263,True
+py_q2a_n_train_3,"q2a n (train, Athlete)",40000,40000,True
+py_q2a_median_chars_train_3,"q2a mediana de caracteres (train, Athlete)",247.0,247.0,True
+py_q2a_median_words_train_3,"q2a mediana de palabras (train, Athlete)",41.0,41.0,True
+py_q2a_over500_train_3,"q2a textos > 500 caracteres (train, Athlete)",192,192,True
+py_q2a_n_train_4,"q2a n (train, OfficeHolder)",40000,40000,True
+py_q2a_median_chars_train_4,"q2a mediana de caracteres (train, OfficeHolder)",307.0,307.0,True
+py_q2a_median_words_train_4,"q2a mediana de palabras (train, OfficeHolder)",50.0,50.0,True
+py_q2a_over500_train_4,"q2a textos > 500 caracteres (train, OfficeHolder)",239,239,True
+py_q2a_n_train_5,"q2a n (train, MeanOfTransportation)",40000,40000,True
+py_q2a_median_chars_train_5,"q2a mediana de caracteres (train, MeanOfTransportation)",334.0,334.0,True
+py_q2a_median_words_train_5,"q2a mediana de palabras (train, MeanOfTransportation)",56.0,56.0,True
+py_q2a_over500_train_5,"q2a textos > 500 caracteres (train, MeanOfTransportation)",179,179,True
+py_q2a_n_train_6,"q2a n (train, Building)",40000,40000,True
+py_q2a_median_chars_train_6,"q2a mediana de caracteres (train, Building)",358.0,358.0,True
+py_q2a_median_words_train_6,"q2a mediana de palabras (train, Building)",59.0,59.0,True
+py_q2a_over500_train_6,"q2a textos > 500 caracteres (train, Building)",128,128,True
+py_q2a_n_train_7,"q2a n (train, NaturalPlace)",40000,40000,True
+py_q2a_median_chars_train_7,"q2a mediana de caracteres (train, NaturalPlace)",222.0,222.0,True
+py_q2a_median_words_train_7,"q2a mediana de palabras (train, NaturalPlace)",38.0,38.0,True
+py_q2a_over500_train_7,"q2a textos > 500 caracteres (train, NaturalPlace)",129,129,True
+py_q2a_n_train_8,"q2a n (train, Village)",40000,40000,True
+py_q2a_median_chars_train_8,"q2a mediana de caracteres (train, Village)",241.0,241.0,True
+py_q2a_median_words_train_8,"q2a mediana de palabras (train, Village)",39.0,39.0,True
+py_q2a_over500_train_8,"q2a textos > 500 caracteres (train, Village)",8,8,True
+py_q2a_n_train_9,"q2a n (train, Animal)",40000,40000,True
+py_q2a_median_chars_train_9,"q2a mediana de caracteres (train, Animal)",155.0,155.0,True
+py_q2a_median_words_train_9,"q2a mediana de palabras (train, Animal)",25.0,25.0,True
+py_q2a_over500_train_9,"q2a textos > 500 caracteres (train, Animal)",229,229,True
+py_q2a_n_train_10,"q2a n (train, Plant)",40000,40000,True
+py_q2a_median_chars_train_10,"q2a mediana de caracteres (train, Plant)",214.0,214.0,True
+py_q2a_median_words_train_10,"q2a mediana de palabras (train, Plant)",34.0,34.0,True
+py_q2a_over500_train_10,"q2a textos > 500 caracteres (train, Plant)",61,61,True
+py_q2a_n_train_11,"q2a n (train, Album)",40000,40000,True
+py_q2a_median_chars_train_11,"q2a mediana de caracteres (train, Album)",265.0,265.0,True
+py_q2a_median_words_train_11,"q2a mediana de palabras (train, Album)",46.0,46.0,True
+py_q2a_over500_train_11,"q2a textos > 500 caracteres (train, Album)",114,114,True
+py_q2a_n_train_12,"q2a n (train, Film)",40000,40000,True
+py_q2a_median_chars_train_12,"q2a mediana de caracteres (train, Film)",261.0,261.0,True
+py_q2a_median_words_train_12,"q2a mediana de palabras (train, Film)",44.0,44.0,True
+py_q2a_over500_train_12,"q2a textos > 500 caracteres (train, Film)",90,90,True
+py_q2a_n_train_13,"q2a n (train, WrittenWork)",40000,40000,True
+py_q2a_median_chars_train_13,"q2a mediana de caracteres (train, WrittenWork)",322.0,322.0,True
+py_q2a_median_words_train_13,"q2a mediana de palabras (train, WrittenWork)",52.0,52.0,True
+py_q2a_over500_train_13,"q2a textos > 500 caracteres (train, WrittenWork)",234,234,True
+py_q2a_n_test_0,"q2a n (test, Company)",5000,5000,True
+py_q2a_median_chars_test_0,"q2a mediana de caracteres (test, Company)",338.0,338.0,True
+py_q2a_median_words_test_0,"q2a mediana de palabras (test, Company)",52.0,52.0,True
+py_q2a_over500_test_0,"q2a textos > 500 caracteres (test, Company)",47,47,True
+py_q2a_n_test_1,"q2a n (test, EducationalInstitution)",5000,5000,True
+py_q2a_median_chars_test_1,"q2a mediana de caracteres (test, EducationalInstitution)",330.0,330.0,True
+py_q2a_median_words_test_1,"q2a mediana de palabras (test, EducationalInstitution)",52.0,52.0,True
+py_q2a_over500_test_1,"q2a textos > 500 caracteres (test, EducationalInstitution)",38,38,True
+py_q2a_n_test_2,"q2a n (test, Artist)",5000,5000,True
+py_q2a_median_chars_test_2,"q2a mediana de caracteres (test, Artist)",300.5,300.5,True
+py_q2a_median_words_test_2,"q2a mediana de palabras (test, Artist)",50.0,50.0,True
+py_q2a_over500_test_2,"q2a textos > 500 caracteres (test, Artist)",37,37,True
+py_q2a_n_test_3,"q2a n (test, Athlete)",5000,5000,True
+py_q2a_median_chars_test_3,"q2a mediana de caracteres (test, Athlete)",247.0,247.0,True
+py_q2a_median_words_test_3,"q2a mediana de palabras (test, Athlete)",41.0,41.0,True
+py_q2a_over500_test_3,"q2a textos > 500 caracteres (test, Athlete)",20,20,True
+py_q2a_n_test_4,"q2a n (test, OfficeHolder)",5000,5000,True
+py_q2a_median_chars_test_4,"q2a mediana de caracteres (test, OfficeHolder)",305.0,305.0,True
+py_q2a_median_words_test_4,"q2a mediana de palabras (test, OfficeHolder)",50.0,50.0,True
+py_q2a_over500_test_4,"q2a textos > 500 caracteres (test, OfficeHolder)",23,23,True
+py_q2a_n_test_5,"q2a n (test, MeanOfTransportation)",5000,5000,True
+py_q2a_median_chars_test_5,"q2a mediana de caracteres (test, MeanOfTransportation)",340.0,340.0,True
+py_q2a_median_words_test_5,"q2a mediana de palabras (test, MeanOfTransportation)",57.0,57.0,True
+py_q2a_over500_test_5,"q2a textos > 500 caracteres (test, MeanOfTransportation)",22,22,True
+py_q2a_n_test_6,"q2a n (test, Building)",5000,5000,True
+py_q2a_median_chars_test_6,"q2a mediana de caracteres (test, Building)",359.0,359.0,True
+py_q2a_median_words_test_6,"q2a mediana de palabras (test, Building)",59.0,59.0,True
+py_q2a_over500_test_6,"q2a textos > 500 caracteres (test, Building)",11,11,True
+py_q2a_n_test_7,"q2a n (test, NaturalPlace)",5000,5000,True
+py_q2a_median_chars_test_7,"q2a mediana de caracteres (test, NaturalPlace)",224.5,224.5,True
+py_q2a_median_words_test_7,"q2a mediana de palabras (test, NaturalPlace)",39.0,39.0,True
+py_q2a_over500_test_7,"q2a textos > 500 caracteres (test, NaturalPlace)",21,21,True
+py_q2a_n_test_8,"q2a n (test, Village)",5000,5000,True
+py_q2a_median_chars_test_8,"q2a mediana de caracteres (test, Village)",241.0,241.0,True
+py_q2a_median_words_test_8,"q2a mediana de palabras (test, Village)",39.0,39.0,True
+py_q2a_over500_test_8,"q2a textos > 500 caracteres (test, Village)",2,2,True
+py_q2a_n_test_9,"q2a n (test, Animal)",5000,5000,True
+py_q2a_median_chars_test_9,"q2a mediana de caracteres (test, Animal)",151.0,151.0,True
+py_q2a_median_words_test_9,"q2a mediana de palabras (test, Animal)",25.0,25.0,True
+py_q2a_over500_test_9,"q2a textos > 500 caracteres (test, Animal)",36,36,True
+py_q2a_n_test_10,"q2a n (test, Plant)",5000,5000,True
+py_q2a_median_chars_test_10,"q2a mediana de caracteres (test, Plant)",211.0,211.0,True
+py_q2a_median_words_test_10,"q2a mediana de palabras (test, Plant)",33.0,33.0,True
+py_q2a_over500_test_10,"q2a textos > 500 caracteres (test, Plant)",6,6,True
+py_q2a_n_test_11,"q2a n (test, Album)",5000,5000,True
+py_q2a_median_chars_test_11,"q2a mediana de caracteres (test, Album)",266.0,266.0,True
+py_q2a_median_words_test_11,"q2a mediana de palabras (test, Album)",46.0,46.0,True
+py_q2a_over500_test_11,"q2a textos > 500 caracteres (test, Album)",20,20,True
+py_q2a_n_test_12,"q2a n (test, Film)",5000,5000,True
+py_q2a_median_chars_test_12,"q2a mediana de caracteres (test, Film)",257.0,257.0,True
+py_q2a_median_words_test_12,"q2a mediana de palabras (test, Film)",44.0,44.0,True
+py_q2a_over500_test_12,"q2a textos > 500 caracteres (test, Film)",9,9,True
+py_q2a_n_test_13,"q2a n (test, WrittenWork)",5000,5000,True
+py_q2a_median_chars_test_13,"q2a mediana de caracteres (test, WrittenWork)",313.0,313.0,True
+py_q2a_median_words_test_13,"q2a mediana de palabras (test, WrittenWork)",51.0,51.0,True
+py_q2a_over500_test_13,"q2a textos > 500 caracteres (test, WrittenWork)",34,34,True
+py_q3a_disamb_0,q3a títulos con desambiguador (Company),2084,2084,True
+py_q3a_definition_0,q3a frase definitoria (Company),30390,30390,True
+py_q3a_disamb_1,q3a títulos con desambiguador (EducationalInstitution),4684,4684,True
+py_q3a_definition_1,q3a frase definitoria (EducationalInstitution),32110,32110,True
+py_q3a_disamb_2,q3a títulos con desambiguador (Artist),3982,3982,True
+py_q3a_definition_2,q3a frase definitoria (Artist),35236,35236,True
+py_q3a_disamb_3,q3a títulos con desambiguador (Athlete),5454,5454,True
+py_q3a_definition_3,q3a frase definitoria (Athlete),37872,37872,True
+py_q3a_disamb_4,q3a títulos con desambiguador (OfficeHolder),3433,3433,True
+py_q3a_definition_4,q3a frase definitoria (OfficeHolder),29656,29656,True
+py_q3a_disamb_5,q3a títulos con desambiguador (MeanOfTransportation),15298,15298,True
+py_q3a_definition_5,q3a frase definitoria (MeanOfTransportation),33669,33669,True
+py_q3a_disamb_6,q3a títulos con desambiguador (Building),6445,6445,True
+py_q3a_definition_6,q3a frase definitoria (Building),29335,29335,True
+py_q3a_disamb_7,q3a títulos con desambiguador (NaturalPlace),10308,10308,True
+py_q3a_definition_7,q3a frase definitoria (NaturalPlace),36091,36091,True
+py_q3a_disamb_8,q3a títulos con desambiguador (Village),842,842,True
+py_q3a_definition_8,q3a frase definitoria (Village),39730,39730,True
+py_q3a_disamb_9,q3a títulos con desambiguador (Animal),897,897,True
+py_q3a_definition_9,q3a frase definitoria (Animal),39027,39027,True
+py_q3a_disamb_10,q3a títulos con desambiguador (Plant),484,484,True
+py_q3a_definition_10,q3a frase definitoria (Plant),37135,37135,True
+py_q3a_disamb_11,q3a títulos con desambiguador (Album),13992,13992,True
+py_q3a_definition_11,q3a frase definitoria (Album),35795,35795,True
+py_q3a_disamb_12,q3a títulos con desambiguador (Film),12703,12703,True
+py_q3a_definition_12,q3a frase definitoria (Film),37997,37997,True
+py_q3a_disamb_13,q3a títulos con desambiguador (WrittenWork),8352,8352,True
+py_q3a_definition_13,q3a frase definitoria (WrittenWork),36822,36822,True
+py_q4_with_year_0,q4 textos con año (Company),22517,22517,True
+py_q4_median_year_0,q4 mediana del primer año (Company),1994.0,1994.0,True
+py_q4_census_0,q4 textos con año y 'census' (Company),6,6,True
+py_q4_with_year_1,q4 textos con año (EducationalInstitution),21017,21017,True
+py_q4_median_year_1,q4 mediana del primer año (EducationalInstitution),1972.0,1972.0,True
+py_q4_census_1,q4 textos con año y 'census' (EducationalInstitution),204,204,True
+py_q4_with_year_2,q4 textos con año (Artist),34652,34652,True
+py_q4_median_year_2,q4 mediana del primer año (Artist),1953.0,1953.0,True
+py_q4_census_2,q4 textos con año y 'census' (Artist),2,2,True
+py_q4_with_year_3,q4 textos con año (Athlete),38658,38658,True
+py_q4_median_year_3,q4 mediana del primer año (Athlete),1977.0,1977.0,True
+py_q4_census_3,q4 textos con año y 'census' (Athlete),1,1,True
+py_q4_with_year_4,q4 textos con año (OfficeHolder),37382,37382,True
+py_q4_median_year_4,q4 mediana del primer año (OfficeHolder),1945.0,1945.0,True
+py_q4_census_4,q4 textos con año y 'census' (OfficeHolder),22,22,True
+py_q4_with_year_5,q4 textos con año (MeanOfTransportation),27906,27906,True
+py_q4_median_year_5,q4 mediana del primer año (MeanOfTransportation),1940.0,1940.0,True
+py_q4_census_5,q4 textos con año y 'census' (MeanOfTransportation),1,1,True
+py_q4_with_year_6,q4 textos con año (Building),27746,27746,True
+py_q4_median_year_6,q4 mediana del primer año (Building),1902.0,1902.0,True
+py_q4_census_6,q4 textos con año y 'census' (Building),12,12,True
+py_q4_with_year_7,q4 textos con año (NaturalPlace),5975,5975,True
+py_q4_median_year_7,q4 mediana del primer año (NaturalPlace),1845.0,1845.0,True
+py_q4_census_7,q4 textos con año y 'census' (NaturalPlace),14,14,True
+py_q4_with_year_8,q4 textos con año (Village),22203,22203,True
+py_q4_median_year_8,q4 mediana del primer año (Village),2006.0,2006.0,True
+py_q4_census_8,q4 textos con año y 'census' (Village),17558,17558,True
+py_q4_with_year_9,q4 textos con año (Animal),7301,7301,True
+py_q4_median_year_9,q4 mediana del primer año (Animal),1923.0,1923.0,True
+py_q4_census_9,q4 textos con año y 'census' (Animal),2,2,True
+py_q4_with_year_10,q4 textos con año (Plant),3933,3933,True
+py_q4_median_year_10,q4 mediana del primer año (Plant),1899.0,1899.0,True
+py_q4_census_10,q4 textos con año y 'census' (Plant),3,3,True
+py_q4_with_year_11,q4 textos con año (Album),33536,33536,True
+py_q4_median_year_11,q4 mediana del primer año (Album),2000.0,2000.0,True
+py_q4_census_11,q4 textos con año y 'census' (Album),1,1,True
+py_q4_with_year_12,q4 textos con año (Film),38392,38392,True
+py_q4_median_year_12,q4 mediana del primer año (Film),1985.0,1985.0,True
+py_q4_census_12,q4 textos con año y 'census' (Film),2,2,True
+py_q4_with_year_13,q4 textos con año (WrittenWork),30069,30069,True
+py_q4_median_year_13,q4 mediana del primer año (WrittenWork),1987.0,1987.0,True
+py_q4_census_13,q4 textos con año y 'census' (WrittenWork),5,5,True
+py_q5b_tp_fp_0,q5b tp/fp de 'company' en test (Company),"(2566, 1181)","(2566, 1181)",True
+py_q5b_tp_fp_1,q5b tp/fp de 'school' en test (EducationalInstitution),"(3494, 1073)","(3494, 1073)",True
+py_q5b_tp_fp_2,q5b tp/fp de 'born' en test (Artist),"(2872, 6863)","(2872, 6863)",True
+py_q5b_tp_fp_3,q5b tp/fp de 'born' en test (Athlete),"(4059, 5676)","(4059, 5676)",True
+py_q5b_tp_fp_4,q5b tp/fp de 'politician' en test (OfficeHolder),"(2446, 59)","(2446, 59)",True
+py_q5b_tp_fp_5,q5b tp/fp de 'navy' en test (MeanOfTransportation),"(1927, 88)","(1927, 88)",True
+py_q5b_tp_fp_6,q5b tp/fp de 'historic' en test (Building),"(2152, 95)","(2152, 95)",True
+py_q5b_tp_fp_7,q5b tp/fp de 'river' en test (NaturalPlace),"(2562, 693)","(2562, 693)",True
+py_q5b_tp_fp_8,q5b tp/fp de 'village' en test (Village),"(4948, 596)","(4948, 596)",True
+py_q5b_tp_fp_9,q5b tp/fp de 'family' en test (Animal),"(3693, 3719)","(3693, 3719)",True
+py_q5b_tp_fp_10,q5b tp/fp de 'species' en test (Plant),"(3541, 2774)","(3541, 2774)",True
+py_q5b_tp_fp_11,q5b tp/fp de 'album' en test (Album),"(4457, 301)","(4457, 301)",True
+py_q5b_tp_fp_12,q5b tp/fp de 'film' en test (Film),"(4675, 706)","(4675, 706)",True
+py_q5b_tp_fp_13,q5b tp/fp de 'published' en test (WrittenWork),"(2581, 355)","(2581, 355)",True
+py_q5c_outcomes,q5c documentos por resultado del clasificador,"[('1_no_rule', 18823), ('2_ambiguous', 16024), ('3_single_correct', 31378), ('4_single_wrong', 3775)]","[('1_no_rule', 18823), ('2_ambiguous', 16024), ('3_single_correct', 31378), ('4_single_wrong', 3775)]",True
+sum_q1a_n,q1a: suma de n por categoría = filas de train,560000,560000,True
+pct_q1a_glued_0,q1a: pct frases pegadas = n/40.000 (Company),21.18,21.18,True
+pct_q1a_glued_1,q1a: pct frases pegadas = n/40.000 (EducationalInstitution),19.33,19.33,True
+pct_q1a_glued_2,q1a: pct frases pegadas = n/40.000 (Artist),21.04,21.04,True
+pct_q1a_glued_3,q1a: pct frases pegadas = n/40.000 (Athlete),23.41,23.41,True
+pct_q1a_glued_4,q1a: pct frases pegadas = n/40.000 (OfficeHolder),19.5,19.5,True
+pct_q1a_glued_5,q1a: pct frases pegadas = n/40.000 (MeanOfTransportation),21.11,21.11,True
+pct_q1a_glued_6,q1a: pct frases pegadas = n/40.000 (Building),24.88,24.88,True
+pct_q1a_glued_7,q1a: pct frases pegadas = n/40.000 (NaturalPlace),17.2,17.2,True
+pct_q1a_glued_8,q1a: pct frases pegadas = n/40.000 (Village),15.69,15.69,True
+pct_q1a_glued_9,q1a: pct frases pegadas = n/40.000 (Animal),22.79,22.79,True
+pct_q1a_glued_10,q1a: pct frases pegadas = n/40.000 (Plant),19.8,19.8,True
+pct_q1a_glued_11,q1a: pct frases pegadas = n/40.000 (Album),12.97,12.97,True
+pct_q1a_glued_12,q1a: pct frases pegadas = n/40.000 (Film),14.02,14.02,True
+pct_q1a_glued_13,q1a: pct frases pegadas = n/40.000 (WrittenWork),16.4,16.4,True
+sum_q2a_n_train,q2a: suma de n = filas de train,560000,560000,True
+sum_q2a_n_test,q2a: suma de n = filas de test,70000,70000,True
+order_q2a_train_0,"q2a: p25 <= mediana <= p75 <= p90 (train, Company)",True,True,True
+order_q2a_train_1,"q2a: p25 <= mediana <= p75 <= p90 (train, EducationalInstitution)",True,True,True
+order_q2a_train_2,"q2a: p25 <= mediana <= p75 <= p90 (train, Artist)",True,True,True
+order_q2a_train_3,"q2a: p25 <= mediana <= p75 <= p90 (train, Athlete)",True,True,True
+order_q2a_train_4,"q2a: p25 <= mediana <= p75 <= p90 (train, OfficeHolder)",True,True,True
+order_q2a_train_5,"q2a: p25 <= mediana <= p75 <= p90 (train, MeanOfTransportation)",True,True,True
+order_q2a_train_6,"q2a: p25 <= mediana <= p75 <= p90 (train, Building)",True,True,True
+order_q2a_train_7,"q2a: p25 <= mediana <= p75 <= p90 (train, NaturalPlace)",True,True,True
+order_q2a_train_8,"q2a: p25 <= mediana <= p75 <= p90 (train, Village)",True,True,True
+order_q2a_train_9,"q2a: p25 <= mediana <= p75 <= p90 (train, Animal)",True,True,True
+order_q2a_train_10,"q2a: p25 <= mediana <= p75 <= p90 (train, Plant)",True,True,True
+order_q2a_train_11,"q2a: p25 <= mediana <= p75 <= p90 (train, Album)",True,True,True
+order_q2a_train_12,"q2a: p25 <= mediana <= p75 <= p90 (train, Film)",True,True,True
+order_q2a_train_13,"q2a: p25 <= mediana <= p75 <= p90 (train, WrittenWork)",True,True,True
+order_q2a_test_0,"q2a: p25 <= mediana <= p75 <= p90 (test, Company)",True,True,True
+order_q2a_test_1,"q2a: p25 <= mediana <= p75 <= p90 (test, EducationalInstitution)",True,True,True
+order_q2a_test_2,"q2a: p25 <= mediana <= p75 <= p90 (test, Artist)",True,True,True
+order_q2a_test_3,"q2a: p25 <= mediana <= p75 <= p90 (test, Athlete)",True,True,True
+order_q2a_test_4,"q2a: p25 <= mediana <= p75 <= p90 (test, OfficeHolder)",True,True,True
+order_q2a_test_5,"q2a: p25 <= mediana <= p75 <= p90 (test, MeanOfTransportation)",True,True,True
+order_q2a_test_6,"q2a: p25 <= mediana <= p75 <= p90 (test, Building)",True,True,True
+order_q2a_test_7,"q2a: p25 <= mediana <= p75 <= p90 (test, NaturalPlace)",True,True,True
+order_q2a_test_8,"q2a: p25 <= mediana <= p75 <= p90 (test, Village)",True,True,True
+order_q2a_test_9,"q2a: p25 <= mediana <= p75 <= p90 (test, Animal)",True,True,True
+order_q2a_test_10,"q2a: p25 <= mediana <= p75 <= p90 (test, Plant)",True,True,True
+order_q2a_test_11,"q2a: p25 <= mediana <= p75 <= p90 (test, Album)",True,True,True
+order_q2a_test_12,"q2a: p25 <= mediana <= p75 <= p90 (test, Film)",True,True,True
+order_q2a_test_13,"q2a: p25 <= mediana <= p75 <= p90 (test, WrittenWork)",True,True,True
+pct_q4_0,q4: pct con año = n_with_year/n (Company),56.29,56.29,True
+pct_q4_1,q4: pct con año = n_with_year/n (EducationalInstitution),52.54,52.54,True
+pct_q4_2,q4: pct con año = n_with_year/n (Artist),86.63,86.63,True
+pct_q4_3,q4: pct con año = n_with_year/n (Athlete),96.65,96.64,True
+pct_q4_4,q4: pct con año = n_with_year/n (OfficeHolder),93.46,93.45,True
+pct_q4_5,q4: pct con año = n_with_year/n (MeanOfTransportation),69.77,69.77,True
+pct_q4_6,q4: pct con año = n_with_year/n (Building),69.36,69.36,True
+pct_q4_7,q4: pct con año = n_with_year/n (NaturalPlace),14.94,14.94,True
+pct_q4_8,q4: pct con año = n_with_year/n (Village),55.51,55.51,True
+pct_q4_9,q4: pct con año = n_with_year/n (Animal),18.25,18.25,True
+pct_q4_10,q4: pct con año = n_with_year/n (Plant),9.83,9.83,True
+pct_q4_11,q4: pct con año = n_with_year/n (Album),83.84,83.84,True
+pct_q4_12,q4: pct con año = n_with_year/n (Film),95.98,95.98,True
+pct_q4_13,q4: pct con año = n_with_year/n (WrittenWork),75.17,75.17,True
+sum_q5b_0,q5b: tp + fn = n_class (Company),5000,5000,True
+sum_q5b_1,q5b: tp + fn = n_class (EducationalInstitution),5000,5000,True
+sum_q5b_2,q5b: tp + fn = n_class (Artist),5000,5000,True
+sum_q5b_3,q5b: tp + fn = n_class (Athlete),5000,5000,True
+sum_q5b_4,q5b: tp + fn = n_class (OfficeHolder),5000,5000,True
+sum_q5b_5,q5b: tp + fn = n_class (MeanOfTransportation),5000,5000,True
+sum_q5b_6,q5b: tp + fn = n_class (Building),5000,5000,True
+sum_q5b_7,q5b: tp + fn = n_class (NaturalPlace),5000,5000,True
+sum_q5b_8,q5b: tp + fn = n_class (Village),5000,5000,True
+sum_q5b_9,q5b: tp + fn = n_class (Animal),5000,5000,True
+sum_q5b_10,q5b: tp + fn = n_class (Plant),5000,5000,True
+sum_q5b_11,q5b: tp + fn = n_class (Album),5000,5000,True
+sum_q5b_12,q5b: tp + fn = n_class (Film),5000,5000,True
+sum_q5b_13,q5b: tp + fn = n_class (WrittenWork),5000,5000,True
+sum_q5c_docs,q5c: suma de documentos = 70.000 (ninguno se descarta),70000,70000,True
+sum_q5c_pct,q5c: suma de porcentajes = 100 (redondeo),100.0,100.0,True

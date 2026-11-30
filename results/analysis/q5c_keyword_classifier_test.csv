@@ -1,0 +1,5 @@
+outcome,n_docs,n_test,pct_of_test
+1_no_rule,18823,70000,26.89
+2_ambiguous,16024,70000,22.89
+3_single_correct,31378,70000,44.83
+4_single_wrong,3775,70000,5.39

@@ -1,0 +1,30 @@
+{
+  "step": "inspect",
+  "executed_at": "2026-11-30T07:21:57+00:00",
+  "dataset": "fancyzhx/dbpedia_14",
+  "dataset_revision": "9abd46cf7fc8b4c64290f26993c540b92aa145ac",
+  "duckdb_version": "1.5.6",
+  "queries": {
+    "i01_schema": {
+      "sql": "queries/inspect/i01_schema.sql",
+      "sql_sha256": "056a3a53d50d9595",
+      "result": "results/inspect/i01_schema.csv",
+      "rows": 6,
+      "fingerprint": "43c08fceca9d393e"
+    },
+    "i02_raw_profile": {
+      "sql": "queries/inspect/i02_raw_profile.sql",
+      "sql_sha256": "dd5c645ad6d88f8c",
+      "result": "results/inspect/i02_raw_profile.csv",
+      "rows": 2,
+      "fingerprint": "7df90eb31352303e"
+    },
+    "i03_raw_label_counts": {
+      "sql": "queries/inspect/i03_raw_label_counts.sql",
+      "sql_sha256": "6d3a092f379d34f9",
+      "result": "results/inspect/i03_raw_label_counts.csv",
+      "rows": 28,
+      "fingerprint": "d771ee96b081e45d"
+    }
+  }
+}

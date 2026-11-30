@@ -1,0 +1,44 @@
+{
+  "step": "checks",
+  "executed_at": "2026-11-30T07:46:29+00:00",
+  "dataset": "fancyzhx/dbpedia_14",
+  "dataset_revision": "9abd46cf7fc8b4c64290f26993c540b92aa145ac",
+  "duckdb_version": "1.5.6",
+  "queries": {
+    "c01_row_counts_before_after": {
+      "sql": "queries/checks/c01_row_counts_before_after.sql",
+      "sql_sha256": "c9ba385d67db986e",
+      "result": "results/checks/c01_row_counts_before_after.csv",
+      "rows": 2,
+      "fingerprint": "ff02ad2e8feb4568"
+    },
+    "c02_label_totals": {
+      "sql": "queries/checks/c02_label_totals.sql",
+      "sql_sha256": "28a96a59cf1065f1",
+      "result": "results/checks/c02_label_totals.csv",
+      "rows": 4,
+      "fingerprint": "c7692f99d5bf4f60"
+    },
+    "c03_keys_nulls_unchanged": {
+      "sql": "queries/checks/c03_keys_nulls_unchanged.sql",
+      "sql_sha256": "81f595594c22c0ee",
+      "result": "results/checks/c03_keys_nulls_unchanged.csv",
+      "rows": 3,
+      "fingerprint": "a781f7ab92e2d3be"
+    },
+    "c04_alternative_formulations": {
+      "sql": "queries/checks/c04_alternative_formulations.sql",
+      "sql_sha256": "8811a0eadff686e0",
+      "result": "results/checks/c04_alternative_formulations.csv",
+      "rows": 3,
+      "fingerprint": "2ed457eba161b140"
+    },
+    "c05_manual_sample": {
+      "sql": "queries/checks/c05_manual_sample.sql",
+      "sql_sha256": "e43e801b3c5d2874",
+      "result": "results/checks/c05_manual_sample.csv",
+      "rows": 30,
+      "fingerprint": "d1ab8f5d9727aafe"
+    }
+  }
+}

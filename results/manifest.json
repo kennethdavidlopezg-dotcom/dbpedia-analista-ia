@@ -1,0 +1,200 @@
+{
+  "dataset": "fancyzhx/dbpedia_14",
+  "dataset_revision": "9abd46cf7fc8b4c64290f26993c540b92aa145ac",
+  "duckdb_version": "1.5.6",
+  "database": "data/analysis.duckdb",
+  "results": [
+    {
+      "result": "results/inspect/i01_schema.csv",
+      "sql": "queries/inspect/i01_schema.sql",
+      "subquestion": "SQ1 (estructura del dataset).",
+      "rows": 6,
+      "fingerprint": "43c08fceca9d393e",
+      "executed_at": "2026-11-30T07:21:57+00:00"
+    },
+    {
+      "result": "results/inspect/i02_raw_profile.csv",
+      "sql": "queries/inspect/i02_raw_profile.sql",
+      "subquestion": "SQ1.",
+      "rows": 2,
+      "fingerprint": "7df90eb31352303e",
+      "executed_at": "2026-11-30T07:21:57+00:00"
+    },
+    {
+      "result": "results/inspect/i03_raw_label_counts.csv",
+      "sql": "queries/inspect/i03_raw_label_counts.sql",
+      "subquestion": "SQ1.",
+      "rows": 28,
+      "fingerprint": "d771ee96b081e45d",
+      "executed_at": "2026-11-30T07:21:57+00:00"
+    },
+    {
+      "result": "results/explore/e01_length_histogram.csv",
+      "sql": "queries/explore/e01_length_histogram.sql",
+      "subquestion": "SQ2.",
+      "rows": 42,
+      "fingerprint": "6c77390a6e70271d",
+      "executed_at": "2026-11-30T07:40:29+00:00"
+    },
+    {
+      "result": "results/explore/e02_text_artifacts.csv",
+      "sql": "queries/explore/e02_text_artifacts.sql",
+      "subquestion": "SQ1.",
+      "rows": 2,
+      "fingerprint": "5b02a5d18d4793c1",
+      "executed_at": "2026-11-30T07:40:29+00:00"
+    },
+    {
+      "result": "results/explore/e03_duplicate_content_groups.csv",
+      "sql": "queries/explore/e03_duplicate_content_groups.sql",
+      "subquestion": "SQ1.",
+      "rows": 1,
+      "fingerprint": "c5b4a88fee6d1606",
+      "executed_at": "2026-11-30T07:40:29+00:00"
+    },
+    {
+      "result": "results/explore/e04_label_examples.csv",
+      "sql": "queries/explore/e04_label_examples.sql",
+      "subquestion": "todas (validez del mapeo de categorías).",
+      "rows": 42,
+      "fingerprint": "98e6c934ce8347d3",
+      "executed_at": "2026-11-30T07:40:29+00:00"
+    },
+    {
+      "result": "results/explore/e05_shortest_texts.csv",
+      "sql": "queries/explore/e05_shortest_texts.sql",
+      "subquestion": "SQ1.",
+      "rows": 20,
+      "fingerprint": "cff319fce369d334",
+      "executed_at": "2026-11-30T07:40:29+00:00"
+    },
+    {
+      "result": "results/analysis/q1a_quality_by_category.csv",
+      "sql": "queries/analysis/q1a_quality_by_category.sql",
+      "subquestion": "SQ1.",
+      "rows": 14,
+      "fingerprint": "310a2aac91e86924",
+      "executed_at": "2026-11-30T07:27:54+00:00"
+    },
+    {
+      "result": "results/analysis/q1b_train_test_overlap.csv",
+      "sql": "queries/analysis/q1b_train_test_overlap.sql",
+      "subquestion": "SQ1 (y validez de SQ5).",
+      "rows": 18,
+      "fingerprint": "7d16c8e633ad328f",
+      "executed_at": "2026-11-30T07:27:54+00:00"
+    },
+    {
+      "result": "results/analysis/q2a_length_by_category.csv",
+      "sql": "queries/analysis/q2a_length_by_category.sql",
+      "subquestion": "SQ2.",
+      "rows": 28,
+      "fingerprint": "21f4c1069e0ea70a",
+      "executed_at": "2026-11-30T07:27:54+00:00"
+    },
+    {
+      "result": "results/analysis/q2b_length_outliers.csv",
+      "sql": "queries/analysis/q2b_length_outliers.sql",
+      "subquestion": "SQ2.",
+      "rows": 14,
+      "fingerprint": "d7f88e200e6bb4dd",
+      "executed_at": "2026-11-30T07:27:54+00:00"
+    },
+    {
+      "result": "results/analysis/q3a_title_and_definition_by_category.csv",
+      "sql": "queries/analysis/q3a_title_and_definition_by_category.sql",
+      "subquestion": "SQ3.",
+      "rows": 14,
+      "fingerprint": "9dc1e6510a3dfdfa",
+      "executed_at": "2026-11-30T07:27:54+00:00"
+    },
+    {
+      "result": "results/analysis/q3b_disambiguator_purity.csv",
+      "sql": "queries/analysis/q3b_disambiguator_purity.sql",
+      "subquestion": "SQ3.",
+      "rows": 92,
+      "fingerprint": "7ad7dc7719d21f3d",
+      "executed_at": "2026-11-30T07:27:54+00:00"
+    },
+    {
+      "result": "results/analysis/q4_years_by_category.csv",
+      "sql": "queries/analysis/q4_years_by_category.sql",
+      "subquestion": "SQ4.",
+      "rows": 14,
+      "fingerprint": "cbef7ab83e95833b",
+      "executed_at": "2026-11-30T07:27:54+00:00"
+    },
+    {
+      "result": "results/analysis/q5a_keyword_candidates_train.csv",
+      "sql": "queries/analysis/q5a_keyword_candidates_train.sql",
+      "subquestion": "SQ5.",
+      "rows": 70,
+      "fingerprint": "3d05a3d1269fba85",
+      "executed_at": "2026-11-30T07:27:54+00:00"
+    },
+    {
+      "result": "results/analysis/q5b_keyword_rule_test_eval.csv",
+      "sql": "queries/analysis/q5b_keyword_rule_test_eval.sql",
+      "subquestion": "SQ5.",
+      "rows": 14,
+      "fingerprint": "aaccd96dbb4be508",
+      "executed_at": "2026-11-30T07:27:54+00:00"
+    },
+    {
+      "result": "results/analysis/q5c_keyword_classifier_test.csv",
+      "sql": "queries/analysis/q5c_keyword_classifier_test.sql",
+      "subquestion": "SQ5.",
+      "rows": 4,
+      "fingerprint": "a360b0c4df4812f0",
+      "executed_at": "2026-11-30T07:27:54+00:00"
+    },
+    {
+      "result": "results/checks/c01_row_counts_before_after.csv",
+      "sql": "queries/checks/c01_row_counts_before_after.sql",
+      "subquestion": "SQ1 (y base de todas las demás).",
+      "rows": 2,
+      "fingerprint": "ff02ad2e8feb4568",
+      "executed_at": "2026-11-30T07:46:29+00:00"
+    },
+    {
+      "result": "results/checks/c02_label_totals.csv",
+      "sql": "queries/checks/c02_label_totals.sql",
+      "subquestion": "SQ1-SQ5.",
+      "rows": 4,
+      "fingerprint": "c7692f99d5bf4f60",
+      "executed_at": "2026-11-30T07:46:29+00:00"
+    },
+    {
+      "result": "results/checks/c03_keys_nulls_unchanged.csv",
+      "sql": "queries/checks/c03_keys_nulls_unchanged.sql",
+      "subquestion": "SQ1-SQ5.",
+      "rows": 3,
+      "fingerprint": "a781f7ab92e2d3be",
+      "executed_at": "2026-11-30T07:46:29+00:00"
+    },
+    {
+      "result": "results/checks/c04_alternative_formulations.csv",
+      "sql": "queries/checks/c04_alternative_formulations.sql",
+      "subquestion": "SQ2, SQ4, SQ5.",
+      "rows": 3,
+      "fingerprint": "2ed457eba161b140",
+      "executed_at": "2026-11-30T07:46:29+00:00"
+    },
+    {
+      "result": "results/checks/c05_manual_sample.csv",
+      "sql": "queries/checks/c05_manual_sample.sql",
+      "subquestion": "SQ1-SQ4 (validez de las definiciones).",
+      "rows": 30,
+      "fingerprint": "d1ab8f5d9727aafe",
+      "executed_at": "2026-11-30T07:46:29+00:00"
+    },
+    {
+      "result": "results/checks/independent_checks.csv",
+      "sql": null,
+      "producer": "scripts/validate.py (Python + pyarrow, sin DuckDB)",
+      "subquestion": "SQ1-SQ5 (validación)",
+      "rows": 310,
+      "fingerprint": "0b3ac88e26ae56cb"
+    }
+  ]
+}

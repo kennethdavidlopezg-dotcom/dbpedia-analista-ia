@@ -1,0 +1,79 @@
+{
+  "step": "analysis",
+  "executed_at": "2026-11-30T07:27:54+00:00",
+  "dataset": "fancyzhx/dbpedia_14",
+  "dataset_revision": "9abd46cf7fc8b4c64290f26993c540b92aa145ac",
+  "duckdb_version": "1.5.6",
+  "queries": {
+    "q1a_quality_by_category": {
+      "sql": "queries/analysis/q1a_quality_by_category.sql",
+      "sql_sha256": "b2b4d5cc47cb2a4e",
+      "result": "results/analysis/q1a_quality_by_category.csv",
+      "rows": 14,
+      "fingerprint": "310a2aac91e86924"
+    },
+    "q1b_train_test_overlap": {
+      "sql": "queries/analysis/q1b_train_test_overlap.sql",
+      "sql_sha256": "cbce5db2732a015c",
+      "result": "results/analysis/q1b_train_test_overlap.csv",
+      "rows": 18,
+      "fingerprint": "7d16c8e633ad328f"
+    },
+    "q2a_length_by_category": {
+      "sql": "queries/analysis/q2a_length_by_category.sql",
+      "sql_sha256": "491100ba124fce2d",
+      "result": "results/analysis/q2a_length_by_category.csv",
+      "rows": 28,
+      "fingerprint": "21f4c1069e0ea70a"
+    },
+    "q2b_length_outliers": {
+      "sql": "queries/analysis/q2b_length_outliers.sql",
+      "sql_sha256": "ae14105d9180d8eb",
+      "result": "results/analysis/q2b_length_outliers.csv",
+      "rows": 14,
+      "fingerprint": "d7f88e200e6bb4dd"
+    },
+    "q3a_title_and_definition_by_category": {
+      "sql": "queries/analysis/q3a_title_and_definition_by_category.sql",
+      "sql_sha256": "8d0ccff5b91ab356",
+      "result": "results/analysis/q3a_title_and_definition_by_category.csv",
+      "rows": 14,
+      "fingerprint": "9dc1e6510a3dfdfa"
+    },
+    "q3b_disambiguator_purity": {
+      "sql": "queries/analysis/q3b_disambiguator_purity.sql",
+      "sql_sha256": "dc0fd33d00569278",
+      "result": "results/analysis/q3b_disambiguator_purity.csv",
+      "rows": 92,
+      "fingerprint": "7ad7dc7719d21f3d"
+    },
+    "q4_years_by_category": {
+      "sql": "queries/analysis/q4_years_by_category.sql",
+      "sql_sha256": "ca2664332e4786fd",
+      "result": "results/analysis/q4_years_by_category.csv",
+      "rows": 14,
+      "fingerprint": "cbef7ab83e95833b"
+    },
+    "q5a_keyword_candidates_train": {
+      "sql": "queries/analysis/q5a_keyword_candidates_train.sql",
+      "sql_sha256": "ea87083b433c33bb",
+      "result": "results/analysis/q5a_keyword_candidates_train.csv",
+      "rows": 70,
+      "fingerprint": "3d05a3d1269fba85"
+    },
+    "q5b_keyword_rule_test_eval": {
+      "sql": "queries/analysis/q5b_keyword_rule_test_eval.sql",
+      "sql_sha256": "be9071569000dae0",
+      "result": "results/analysis/q5b_keyword_rule_test_eval.csv",
+      "rows": 14,
+      "fingerprint": "aaccd96dbb4be508"
+    },
+    "q5c_keyword_classifier_test": {
+      "sql": "queries/analysis/q5c_keyword_classifier_test.sql",
+      "sql_sha256": "2085a1ac938d69e7",
+      "result": "results/analysis/q5c_keyword_classifier_test.csv",
+      "rows": 4,
+      "fingerprint": "a360b0c4df4812f0"
+    }
+  }
+}

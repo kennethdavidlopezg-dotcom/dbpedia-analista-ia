@@ -1,0 +1,3 @@
+split,n_rows,null_label,null_title,null_content,empty_title,empty_content,distinct_labels,min_label,max_label,distinct_titles,distinct_contents
+test,70000,0,0,0,0,0,14,0,13,70000,70000
+train,560000,0,0,0,0,0,14,0,13,560000,559879

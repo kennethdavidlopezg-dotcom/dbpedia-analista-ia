@@ -1,0 +1,3 @@
+check_id,description,expected,observed,passed
+c01_test,filas declaradas = Parquet = articles = article_features (test),70000,70000 / 70000 / 70000,True
+c01_train,filas declaradas = Parquet = articles = article_features (train),560000,560000 / 560000 / 560000,True

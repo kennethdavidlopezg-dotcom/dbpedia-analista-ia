@@ -1,0 +1,4 @@
+check_id,description,expected,observed,passed
+c03_no_nulls,"sin NULL en label, title, content",0,0,True
+c03_text_unchanged,filas de articles distintas del Parquet original (de 630000 comparadas),0,0,True
+c03_unique_article_id,article_id único en articles y en article_features,0 repetidos,0 repetidos,True

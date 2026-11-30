@@ -1,0 +1,4 @@
+check_id,description,expected,observed,passed
+c04_q5_tp_regex_vs_view,tp y activaciones (tp+fp) de las 14 reglas en test: regex sobre texto vs. doc_words,45973 tp / 70152 activaciones,45973 tp / 70152 activaciones,True
+c04_words_two_ways,n_words distinto entre string_split y espacios+1,0,0,True
+c04_year_two_ways,discrepancias entre first_year y n_year_mentions,0,0,True

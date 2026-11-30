@@ -1,0 +1,2 @@
+split,n_groups,n_rows_in_groups,n_extra_rows,max_group_size,n_groups_with_conflicting_labels
+train,95,216,121,15,0

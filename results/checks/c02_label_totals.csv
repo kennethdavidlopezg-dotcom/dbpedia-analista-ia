@@ -1,0 +1,5 @@
+check_id,description,expected,observed,passed
+c02_all_labels_named,filas de articles_full (con nombre) = filas de articles,630000,630000,True
+c02_balanced,todas las etiquetas tienen 40.000 (train) y 5.000 (test) filas,28 grupos correctos,28 grupos correctos,True
+c02_distinct_labels,etiquetas distintas en cada split = 14,14 / 14,14 / 14,True
+c02_sum_by_label,suma de filas por etiqueta = filas totales,630000,630000,True

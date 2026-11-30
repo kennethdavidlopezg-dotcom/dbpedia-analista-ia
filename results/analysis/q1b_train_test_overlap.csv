@@ -1,0 +1,19 @@
+test_article_id,train_article_id,same_title,same_content,test_label,train_label,test_title,train_title
+564670,26355,False,True,0,0,Nomura Group,Nomura Holdings
+569715,41811,False,True,1,1,Lourdes Mount College of Engineering and Technology,Lourdes Mount College of Engineering & Technology
+588712,233587,False,True,5,5,Finnish submarine AG-16,Russian submarine AG-12
+595356,301635,False,True,7,7,Mühlbach (Altmühl),Mühlbach (Gleiritschbach)
+595362,307439,False,True,7,7,Cireș River,Cireș River (Coțatcu)
+595401,283854,False,True,7,7,Râșdaș River,Țiganu River (Bâsca Mare)
+595601,315173,False,True,7,7,Valea Neagră River (Olt),Valea Neagră River (Prejmer)
+596172,297294,False,True,7,7,Bilstein (Kaufunger Wald),Bilstein (Vogelsberg)
+596492,281518,False,True,7,7,Westerbach (Kahl),Westernach (Mindel)
+596492,294809,False,True,7,7,Westerbach (Kahl),Westerbach (Hasel)
+596876,312117,False,True,7,7,Kleine Ohe (Danube),Kleine Ohe (Ilz)
+597013,280842,False,True,7,7,Putnișoara River (Moldova),Putnișoara River (Suceava)
+597233,305590,False,True,7,7,Ogașu Babei,Ogașu Mare (Nera)
+599408,305108,False,True,7,7,Fieru River (Cojoci),Fieru River (Iacobeni)
+599644,301765,False,True,7,7,Pârâul Adânc (Aita Mare),Pârâul Adânc (Micloșoara)
+602530,349766,False,True,8,8,Bekhsimle Dhartigaun,Bekhsimle
+617278,449320,False,True,11,11,The Tribute,Burzum Tribute Attakk
+618746,454283,False,True,11,11,The Very Best of Bonnie Tyler (1981),The Very Best of Bonnie Tyler (1993)

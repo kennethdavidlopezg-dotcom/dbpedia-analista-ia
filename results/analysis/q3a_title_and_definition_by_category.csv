@@ -1,0 +1,15 @@
+label,category,n,n_with_disambiguator,pct_with_disambiguator,top_disambiguator_word,n_top_disambiguator,top_disambiguator_share,n_with_definition,pct_with_definition
+0,Company,40000,2084,5.21,company,608,29.17,30390,75.97
+1,EducationalInstitution,40000,4684,11.71,texas,330,7.05,32110,80.28
+2,Artist,40000,3982,9.96,musician,917,23.03,35236,88.09
+3,Athlete,40000,5454,13.64,footballer,1271,23.3,37872,94.68
+4,OfficeHolder,40000,3433,8.58,politician,2402,69.97,29656,74.14
+5,MeanOfTransportation,40000,15298,38.24,ship,376,2.46,33669,84.17
+6,Building,40000,6445,16.11,york,518,8.04,29335,73.34
+7,NaturalPlace,40000,10308,25.77,crater,1280,12.42,36091,90.23
+8,Village,40000,842,2.11,district,109,12.95,39730,99.33
+9,Animal,40000,897,2.24,horse,314,35.01,39027,97.57
+10,Plant,40000,484,1.21,plant,250,51.65,37135,92.84
+11,Album,40000,13992,34.98,album,12286,87.81,35795,89.49
+12,Film,40000,12703,31.76,film,12405,97.65,37997,94.99
+13,WrittenWork,40000,8352,20.88,novel,3279,39.26,36822,92.06

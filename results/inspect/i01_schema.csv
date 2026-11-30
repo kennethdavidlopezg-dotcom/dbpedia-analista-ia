@@ -1,0 +1,7 @@
+split,column_name,column_type
+test,content,VARCHAR
+test,label,BIGINT
+test,title,VARCHAR
+train,content,VARCHAR
+train,label,BIGINT
+train,title,VARCHAR
