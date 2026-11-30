@@ -1,0 +1,18 @@
+# Python environment created by uv
+.venv/
+__pycache__/
+*.pyc
+
+# Dataset and database: recreated by scripts/download_data.py and scripts/prepare_data.py.
+# The data is never committed (CC BY-SA 3.0 dataset, ~120 MB raw + ~160 MB database).
+data/
+
+# Per-machine MCP configuration (copy of .mcp.json.example)
+.mcp.json
+
+# Personal Claude Code settings
+.claude/settings.local.json
+
+# OS files
+.DS_Store
+Thumbs.db

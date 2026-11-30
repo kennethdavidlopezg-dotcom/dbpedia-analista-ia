@@ -1,0 +1,18 @@
+[project]
+name = "dbpedia-analista-ia"
+version = "1.0.0"
+description = "Tu analista de Big Data con IA: análisis reproducible de fancyzhx/dbpedia_14 con DuckDB."
+readme = "README.md"
+# Same Python as the seminar; uv downloads it if missing.
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    # Must match the DuckDB version used by mcp-server-motherduck 1.1.0:
+    # a database file written by a newer DuckDB cannot be opened by the MCP server.
+    "duckdb==1.5.6",
+    "huggingface-hub>=0.34",
+    # Second, independent Parquet reader used only by scripts/validate.py.
+    "pyarrow>=18",
+]
+
+[tool.uv]
+package = false
