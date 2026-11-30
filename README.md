@@ -23,8 +23,8 @@ RAM: 8 GB (la validación independiente carga los textos de train en Python).
 ## 2. Instalación y entorno
 
 ```bash
-git clone <url-de-este-repositorio>
-cd <carpeta-del-repositorio>
+git clone https://github.com/kennethdavidlopezg-dotcom/dbpedia-analista-ia.git
+cd dbpedia-analista-ia
 uv sync
 ```
 
