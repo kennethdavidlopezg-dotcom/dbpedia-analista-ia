@@ -16,3 +16,8 @@ data/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Copies for other agents (Codex), not part of the required structure
+.agents/
+.codex/
+AGENTS.md
